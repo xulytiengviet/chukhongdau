@@ -24,6 +24,7 @@ jobs:
   build:
     name: build · ${{ matrix.label }}
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
     strategy:
       fail-fast: false
       matrix:
@@ -31,10 +32,10 @@ jobs:
           - os: ubuntu-latest
             label: linux-x86_64
             artifact: nom-app-linux
-          - os: macos-14  # Apple Silicon
+          - os: macos-15  # Apple Silicon
             label: macos-arm64
             artifact: nom-app-macos-arm64
-          - os: macos-13  # Intel
+          - os: macos-15-intel  # Intel
             label: macos-x86_64
             artifact: nom-app-macos-x86_64
           - os: windows-latest
