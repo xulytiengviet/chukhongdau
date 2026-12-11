@@ -15,3 +15,5 @@ Baseline hiện hữu: 13.563 unigram, 224.993 bigram (xem site/SOURCES.md). Ti�
 Browser/Node 22: site/reversible/core.mjs (encode/decode, pack/unpack).
 Run: node site/reversible/test.mjs. Demo: site/reversible/index.html (HTTP localhost hoặc HTTPS). 
 Upstream LONG-VN-FOLD 1.0.0: https://github.com/xulytiengviet/thuattoanlong/tree/424c9b55dabf0c52bd3eec92490867f864e2a689 (MIT notice retained). Existing repo Apache-2.0 preserved.
+
+Python SDK: examples/long_rev.py; test `python examples/test_long_rev.py`. Shared JSON GOLD and SHA-256 protocol. Generate supervised pairs with `python training/diacritic/prepare_long_pairs.py corpus.jsonl output` (new output files only). 80/10/10 deterministic split by stable document ID, before generating line pairs; near-duplicate documents with different IDs still require deduplication before this step. Training and real-world evaluation are not included in this commit.

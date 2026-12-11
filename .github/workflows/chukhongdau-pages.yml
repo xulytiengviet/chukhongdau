@@ -2,7 +2,7 @@ name: Chukhongdau Pages
 on:
   push:
     branches: [main]
-    paths: ['site/**', 'scripts/benchmark-browser-chat.cjs', 'benchmarks/data/diacritic_eval_v0.txt', '.github/workflows/chukhongdau-pages.yml']
+    paths: ['site/**', 'examples/*long_rev.py', 'training/diacritic/prepare_long_pairs.py', 'scripts/benchmark-browser-chat.cjs', 'benchmarks/data/diacritic_eval_v0.txt', '.github/workflows/chukhongdau-pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -22,6 +22,10 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python examples/test_long_rev.py
       - run: node site/reversible/test.mjs && node site/test.cjs && node site/test-async.cjs && node scripts/benchmark-browser-chat.cjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
