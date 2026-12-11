@@ -1,0 +1,4037 @@
+{
+  "vectors": [
+    {
+      "input": "",
+      "expected": "",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "",
+        "patches": []
+      }
+    },
+    {
+      "input": "ma má mà mả mã mạ",
+      "expected": "ma má mà mả mã mạ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "ma ma ma ma ma ma",
+        "patches": [
+          [
+            4,
+            "á"
+          ],
+          [
+            7,
+            "à"
+          ],
+          [
+            10,
+            "ả"
+          ],
+          [
+            13,
+            "ã"
+          ],
+          [
+            16,
+            "ạ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Đất nước Việt Nam.",
+      "expected": "Đất nước Việt Nam.",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Dat nuoc Viet Nam.",
+        "patches": [
+          [
+            0,
+            "Đ"
+          ],
+          [
+            1,
+            "ấ"
+          ],
+          [
+            5,
+            "ư"
+          ],
+          [
+            6,
+            "ớ"
+          ],
+          [
+            11,
+            "ệ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "😊 Đặng\tThị\r\nÁnh — 日本語",
+      "expected": "😊 Đặng\tThị\r\nÁnh — 日本語",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "😊 Dang\tThi\r\nAnh — 日本語",
+        "patches": [
+          [
+            2,
+            "Đ"
+          ],
+          [
+            3,
+            "ặ"
+          ],
+          [
+            9,
+            "ị"
+          ],
+          [
+            12,
+            "Á"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Tiếng Việt",
+      "expected": "Tiếng Việt",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Tieng Viet",
+        "patches": [
+          [
+            2,
+            "ế"
+          ],
+          [
+            8,
+            "ệ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ắ́",
+      "expected": "ắ́",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "á",
+        "patches": [
+          [
+            0,
+            "ắ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "\u0000ABC",
+      "expected": "\u0000ABC",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "\u0000ABC",
+        "patches": []
+      }
+    },
+    {
+      "input": "K Café München",
+      "expected": "K Café München",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "K Cafe München",
+        "patches": [
+          [
+            5,
+            "é"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "á̧",
+      "expected": "á̧",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a̧",
+        "patches": [
+          [
+            0,
+            "á"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "https://example.vn/?q=1",
+      "expected": "https://example.vn/?q=1",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "https://example.vn/?q=1",
+        "patches": []
+      }
+    },
+    {
+      "input": "á",
+      "expected": "á",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "á"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ĐƯỜNG ĐẾN TRƯỜNG",
+      "expected": "ĐƯỜNG ĐẾN TRƯỜNG",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "DUONG DEN TRUONG",
+        "patches": [
+          [
+            0,
+            "Đ"
+          ],
+          [
+            1,
+            "Ư"
+          ],
+          [
+            2,
+            "Ờ"
+          ],
+          [
+            6,
+            "Đ"
+          ],
+          [
+            7,
+            "Ế"
+          ],
+          [
+            12,
+            "Ư"
+          ],
+          [
+            13,
+            "Ờ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "à",
+      "expected": "à",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "à"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "á",
+      "expected": "á",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "á"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ạ",
+      "expected": "ạ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ạ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ả",
+      "expected": "ả",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ả"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ã",
+      "expected": "ã",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ã"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "â",
+      "expected": "â",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "â"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ầ",
+      "expected": "ầ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ầ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ấ",
+      "expected": "ấ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ấ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ậ",
+      "expected": "ậ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ậ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẩ",
+      "expected": "ẩ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ẩ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẫ",
+      "expected": "ẫ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ẫ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ă",
+      "expected": "ă",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ă"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ằ",
+      "expected": "ằ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ằ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ắ",
+      "expected": "ắ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ắ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ặ",
+      "expected": "ặ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ặ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẳ",
+      "expected": "ẳ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ẳ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẵ",
+      "expected": "ẵ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ẵ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "è",
+      "expected": "è",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "è"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "é",
+      "expected": "é",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "é"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẹ",
+      "expected": "ẹ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ẹ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẻ",
+      "expected": "ẻ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ẻ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẽ",
+      "expected": "ẽ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ẽ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ê",
+      "expected": "ê",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ê"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ề",
+      "expected": "ề",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ề"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ế",
+      "expected": "ế",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ế"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ệ",
+      "expected": "ệ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ệ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ể",
+      "expected": "ể",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ể"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ễ",
+      "expected": "ễ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ễ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ì",
+      "expected": "ì",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "i",
+        "patches": [
+          [
+            0,
+            "ì"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "í",
+      "expected": "í",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "i",
+        "patches": [
+          [
+            0,
+            "í"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ị",
+      "expected": "ị",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "i",
+        "patches": [
+          [
+            0,
+            "ị"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỉ",
+      "expected": "ỉ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "i",
+        "patches": [
+          [
+            0,
+            "ỉ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ĩ",
+      "expected": "ĩ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "i",
+        "patches": [
+          [
+            0,
+            "ĩ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ò",
+      "expected": "ò",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ò"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ó",
+      "expected": "ó",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ó"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ọ",
+      "expected": "ọ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ọ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỏ",
+      "expected": "ỏ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ỏ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "õ",
+      "expected": "õ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "õ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ô",
+      "expected": "ô",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ô"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ồ",
+      "expected": "ồ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ồ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ố",
+      "expected": "ố",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ố"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ộ",
+      "expected": "ộ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ộ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ổ",
+      "expected": "ổ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ổ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỗ",
+      "expected": "ỗ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ỗ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ơ",
+      "expected": "ơ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ơ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ờ",
+      "expected": "ờ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ờ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ớ",
+      "expected": "ớ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ớ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ợ",
+      "expected": "ợ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ợ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ở",
+      "expected": "ở",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ở"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỡ",
+      "expected": "ỡ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ỡ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ù",
+      "expected": "ù",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ù"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ú",
+      "expected": "ú",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ú"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ụ",
+      "expected": "ụ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ụ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ủ",
+      "expected": "ủ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ủ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ũ",
+      "expected": "ũ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ũ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ư",
+      "expected": "ư",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ư"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ừ",
+      "expected": "ừ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ừ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ứ",
+      "expected": "ứ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ứ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ự",
+      "expected": "ự",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ự"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ử",
+      "expected": "ử",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ử"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ữ",
+      "expected": "ữ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ữ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỳ",
+      "expected": "ỳ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "y",
+        "patches": [
+          [
+            0,
+            "ỳ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ý",
+      "expected": "ý",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "y",
+        "patches": [
+          [
+            0,
+            "ý"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỵ",
+      "expected": "ỵ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "y",
+        "patches": [
+          [
+            0,
+            "ỵ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỷ",
+      "expected": "ỷ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "y",
+        "patches": [
+          [
+            0,
+            "ỷ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỹ",
+      "expected": "ỹ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "y",
+        "patches": [
+          [
+            0,
+            "ỹ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "đ",
+      "expected": "đ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "d",
+        "patches": [
+          [
+            0,
+            "đ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "À",
+      "expected": "À",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "À"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Á",
+      "expected": "Á",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Á"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ạ",
+      "expected": "Ạ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ạ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ả",
+      "expected": "Ả",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ả"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ã",
+      "expected": "Ã",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ã"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Â",
+      "expected": "Â",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Â"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ầ",
+      "expected": "Ầ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ầ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ấ",
+      "expected": "Ấ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ấ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ậ",
+      "expected": "Ậ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ậ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẩ",
+      "expected": "Ẩ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ẩ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẫ",
+      "expected": "Ẫ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ẫ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ă",
+      "expected": "Ă",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ă"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ằ",
+      "expected": "Ằ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ằ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ắ",
+      "expected": "Ắ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ắ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ặ",
+      "expected": "Ặ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ặ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẳ",
+      "expected": "Ẳ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ẳ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẵ",
+      "expected": "Ẵ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ẵ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "È",
+      "expected": "È",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "È"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "É",
+      "expected": "É",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "É"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẹ",
+      "expected": "Ẹ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ẹ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẻ",
+      "expected": "Ẻ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ẻ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẽ",
+      "expected": "Ẽ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ẽ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ê",
+      "expected": "Ê",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ê"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ề",
+      "expected": "Ề",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ề"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ế",
+      "expected": "Ế",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ế"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ệ",
+      "expected": "Ệ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ệ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ể",
+      "expected": "Ể",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ể"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ễ",
+      "expected": "Ễ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ễ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ì",
+      "expected": "Ì",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "I",
+        "patches": [
+          [
+            0,
+            "Ì"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Í",
+      "expected": "Í",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "I",
+        "patches": [
+          [
+            0,
+            "Í"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ị",
+      "expected": "Ị",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "I",
+        "patches": [
+          [
+            0,
+            "Ị"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỉ",
+      "expected": "Ỉ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "I",
+        "patches": [
+          [
+            0,
+            "Ỉ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ĩ",
+      "expected": "Ĩ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "I",
+        "patches": [
+          [
+            0,
+            "Ĩ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ò",
+      "expected": "Ò",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ò"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ó",
+      "expected": "Ó",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ó"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ọ",
+      "expected": "Ọ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ọ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỏ",
+      "expected": "Ỏ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ỏ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Õ",
+      "expected": "Õ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Õ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ô",
+      "expected": "Ô",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ô"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ồ",
+      "expected": "Ồ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ồ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ố",
+      "expected": "Ố",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ố"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ộ",
+      "expected": "Ộ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ộ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ổ",
+      "expected": "Ổ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ổ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỗ",
+      "expected": "Ỗ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ỗ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ơ",
+      "expected": "Ơ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ơ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ờ",
+      "expected": "Ờ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ờ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ớ",
+      "expected": "Ớ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ớ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ợ",
+      "expected": "Ợ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ợ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ở",
+      "expected": "Ở",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ở"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỡ",
+      "expected": "Ỡ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ỡ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ù",
+      "expected": "Ù",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ù"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ú",
+      "expected": "Ú",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ú"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ụ",
+      "expected": "Ụ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ụ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ủ",
+      "expected": "Ủ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ủ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ũ",
+      "expected": "Ũ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ũ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ư",
+      "expected": "Ư",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ư"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ừ",
+      "expected": "Ừ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ừ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ứ",
+      "expected": "Ứ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ứ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ự",
+      "expected": "Ự",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ự"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ử",
+      "expected": "Ử",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ử"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ữ",
+      "expected": "Ữ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ữ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỳ",
+      "expected": "Ỳ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Y",
+        "patches": [
+          [
+            0,
+            "Ỳ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ý",
+      "expected": "Ý",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Y",
+        "patches": [
+          [
+            0,
+            "Ý"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỵ",
+      "expected": "Ỵ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Y",
+        "patches": [
+          [
+            0,
+            "Ỵ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỷ",
+      "expected": "Ỷ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Y",
+        "patches": [
+          [
+            0,
+            "Ỷ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỹ",
+      "expected": "Ỹ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Y",
+        "patches": [
+          [
+            0,
+            "Ỹ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Đ",
+      "expected": "Đ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "D",
+        "patches": [
+          [
+            0,
+            "Đ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "à",
+      "expected": "à",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "à"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "á",
+      "expected": "á",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "á"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ạ",
+      "expected": "ạ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ạ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ả",
+      "expected": "ả",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ả"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ã",
+      "expected": "ã",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ã"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "â",
+      "expected": "â",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "â"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ầ",
+      "expected": "ầ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ầ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ấ",
+      "expected": "ấ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ấ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ậ",
+      "expected": "ậ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ậ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẩ",
+      "expected": "ẩ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ẩ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẫ",
+      "expected": "ẫ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ẫ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ă",
+      "expected": "ă",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ă"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ằ",
+      "expected": "ằ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ằ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ắ",
+      "expected": "ắ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ắ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ặ",
+      "expected": "ặ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ặ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẳ",
+      "expected": "ẳ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ẳ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẵ",
+      "expected": "ẵ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "a",
+        "patches": [
+          [
+            0,
+            "ẵ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "è",
+      "expected": "è",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "è"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "é",
+      "expected": "é",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "é"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẹ",
+      "expected": "ẹ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ẹ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẻ",
+      "expected": "ẻ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ẻ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ẽ",
+      "expected": "ẽ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ẽ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ê",
+      "expected": "ê",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ê"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ề",
+      "expected": "ề",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ề"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ế",
+      "expected": "ế",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ế"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ệ",
+      "expected": "ệ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ệ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ể",
+      "expected": "ể",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ể"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ễ",
+      "expected": "ễ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "e",
+        "patches": [
+          [
+            0,
+            "ễ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ì",
+      "expected": "ì",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "i",
+        "patches": [
+          [
+            0,
+            "ì"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "í",
+      "expected": "í",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "i",
+        "patches": [
+          [
+            0,
+            "í"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ị",
+      "expected": "ị",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "i",
+        "patches": [
+          [
+            0,
+            "ị"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỉ",
+      "expected": "ỉ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "i",
+        "patches": [
+          [
+            0,
+            "ỉ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ĩ",
+      "expected": "ĩ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "i",
+        "patches": [
+          [
+            0,
+            "ĩ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ò",
+      "expected": "ò",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ò"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ó",
+      "expected": "ó",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ó"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ọ",
+      "expected": "ọ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ọ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỏ",
+      "expected": "ỏ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ỏ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "õ",
+      "expected": "õ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "õ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ô",
+      "expected": "ô",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ô"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ồ",
+      "expected": "ồ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ồ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ố",
+      "expected": "ố",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ố"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ộ",
+      "expected": "ộ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ộ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ổ",
+      "expected": "ổ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ổ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỗ",
+      "expected": "ỗ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ỗ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ơ",
+      "expected": "ơ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ơ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ờ",
+      "expected": "ờ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ờ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ớ",
+      "expected": "ớ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ớ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ợ",
+      "expected": "ợ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ợ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ở",
+      "expected": "ở",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ở"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỡ",
+      "expected": "ỡ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "o",
+        "patches": [
+          [
+            0,
+            "ỡ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ù",
+      "expected": "ù",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ù"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ú",
+      "expected": "ú",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ú"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ụ",
+      "expected": "ụ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ụ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ủ",
+      "expected": "ủ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ủ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ũ",
+      "expected": "ũ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ũ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ư",
+      "expected": "ư",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ư"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ừ",
+      "expected": "ừ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ừ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ứ",
+      "expected": "ứ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ứ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ự",
+      "expected": "ự",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ự"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ử",
+      "expected": "ử",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ử"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ữ",
+      "expected": "ữ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "u",
+        "patches": [
+          [
+            0,
+            "ữ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỳ",
+      "expected": "ỳ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "y",
+        "patches": [
+          [
+            0,
+            "ỳ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ý",
+      "expected": "ý",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "y",
+        "patches": [
+          [
+            0,
+            "ý"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỵ",
+      "expected": "ỵ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "y",
+        "patches": [
+          [
+            0,
+            "ỵ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỷ",
+      "expected": "ỷ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "y",
+        "patches": [
+          [
+            0,
+            "ỷ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "ỹ",
+      "expected": "ỹ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "y",
+        "patches": [
+          [
+            0,
+            "ỹ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "đ",
+      "expected": "đ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "d",
+        "patches": [
+          [
+            0,
+            "đ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "À",
+      "expected": "À",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "À"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Á",
+      "expected": "Á",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Á"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ạ",
+      "expected": "Ạ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ạ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ả",
+      "expected": "Ả",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ả"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ã",
+      "expected": "Ã",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ã"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Â",
+      "expected": "Â",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Â"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ầ",
+      "expected": "Ầ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ầ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ấ",
+      "expected": "Ấ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ấ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ậ",
+      "expected": "Ậ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ậ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẩ",
+      "expected": "Ẩ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ẩ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẫ",
+      "expected": "Ẫ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ẫ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ă",
+      "expected": "Ă",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ă"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ằ",
+      "expected": "Ằ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ằ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ắ",
+      "expected": "Ắ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ắ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ặ",
+      "expected": "Ặ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ặ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẳ",
+      "expected": "Ẳ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ẳ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẵ",
+      "expected": "Ẵ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "A",
+        "patches": [
+          [
+            0,
+            "Ẵ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "È",
+      "expected": "È",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "È"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "É",
+      "expected": "É",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "É"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẹ",
+      "expected": "Ẹ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ẹ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẻ",
+      "expected": "Ẻ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ẻ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ẽ",
+      "expected": "Ẽ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ẽ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ê",
+      "expected": "Ê",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ê"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ề",
+      "expected": "Ề",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ề"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ế",
+      "expected": "Ế",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ế"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ệ",
+      "expected": "Ệ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ệ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ể",
+      "expected": "Ể",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ể"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ễ",
+      "expected": "Ễ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "E",
+        "patches": [
+          [
+            0,
+            "Ễ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ì",
+      "expected": "Ì",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "I",
+        "patches": [
+          [
+            0,
+            "Ì"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Í",
+      "expected": "Í",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "I",
+        "patches": [
+          [
+            0,
+            "Í"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ị",
+      "expected": "Ị",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "I",
+        "patches": [
+          [
+            0,
+            "Ị"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỉ",
+      "expected": "Ỉ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "I",
+        "patches": [
+          [
+            0,
+            "Ỉ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ĩ",
+      "expected": "Ĩ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "I",
+        "patches": [
+          [
+            0,
+            "Ĩ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ò",
+      "expected": "Ò",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ò"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ó",
+      "expected": "Ó",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ó"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ọ",
+      "expected": "Ọ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ọ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỏ",
+      "expected": "Ỏ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ỏ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Õ",
+      "expected": "Õ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Õ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ô",
+      "expected": "Ô",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ô"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ồ",
+      "expected": "Ồ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ồ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ố",
+      "expected": "Ố",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ố"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ộ",
+      "expected": "Ộ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ộ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ổ",
+      "expected": "Ổ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ổ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỗ",
+      "expected": "Ỗ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ỗ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ơ",
+      "expected": "Ơ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ơ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ờ",
+      "expected": "Ờ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ờ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ớ",
+      "expected": "Ớ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ớ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ợ",
+      "expected": "Ợ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ợ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ở",
+      "expected": "Ở",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ở"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỡ",
+      "expected": "Ỡ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "O",
+        "patches": [
+          [
+            0,
+            "Ỡ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ù",
+      "expected": "Ù",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ù"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ú",
+      "expected": "Ú",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ú"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ụ",
+      "expected": "Ụ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ụ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ủ",
+      "expected": "Ủ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ủ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ũ",
+      "expected": "Ũ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ũ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ư",
+      "expected": "Ư",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ư"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ừ",
+      "expected": "Ừ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ừ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ứ",
+      "expected": "Ứ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ứ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ự",
+      "expected": "Ự",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ự"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ử",
+      "expected": "Ử",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ử"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ữ",
+      "expected": "Ữ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "U",
+        "patches": [
+          [
+            0,
+            "Ữ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỳ",
+      "expected": "Ỳ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Y",
+        "patches": [
+          [
+            0,
+            "Ỳ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ý",
+      "expected": "Ý",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Y",
+        "patches": [
+          [
+            0,
+            "Ý"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỵ",
+      "expected": "Ỵ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Y",
+        "patches": [
+          [
+            0,
+            "Ỵ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỷ",
+      "expected": "Ỷ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Y",
+        "patches": [
+          [
+            0,
+            "Ỷ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Ỹ",
+      "expected": "Ỹ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "Y",
+        "patches": [
+          [
+            0,
+            "Ỹ"
+          ]
+        ]
+      }
+    },
+    {
+      "input": "Đ",
+      "expected": "Đ",
+      "packet": {
+        "format": "LONG-REV-1",
+        "folded": "D",
+        "patches": [
+          [
+            0,
+            "Đ"
+          ]
+        ]
+      }
+    }
+  ],
+  "malformed": [
+    {
+      "format": "bad",
+      "folded": "a",
+      "patches": []
+    },
+    {
+      "format": "LONG-REV-1",
+      "folded": "a",
+      "patches": [
+        [
+          1,
+          "á"
+        ]
+      ]
+    },
+    {
+      "format": "LONG-REV-1",
+      "folded": "a",
+      "patches": [
+        [
+          0,
+          "ế"
+        ]
+      ]
+    },
+    {
+      "format": "LONG-REV-1",
+      "folded": "a",
+      "patches": [
+        [
+          0,
+          "á"
+        ],
+        [
+          0,
+          "à"
+        ]
+      ]
+    },
+    {
+      "format": "LONG-REV-1",
+      "folded": "á",
+      "patches": []
+    },
+    {
+      "format": "LONG-REV-1",
+      "folded": "a",
+      "patches": [
+        [
+          0,
+          "a"
+        ]
+      ]
+    }
+  ]
+}

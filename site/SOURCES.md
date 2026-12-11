@@ -33,3 +33,6 @@ The model is loaded once per Web Worker from the same origin. No typed text leav
 The optional chat expansion table adapts a subset of `vicare_safe/text.py` at
 [ViCare-Safe d0aaeb9](https://github.com/chinguyenkhac/ViCare/blob/d0aaeb9c618afe206dd8b17f9ab37a4593692fd3/vicare_safe/text.py).
 See [the MIT notice](vendor/VICARE-LICENSE.txt). No ViHealthQA records, retrieval models or clinical outputs are distributed.
+
+## LONG-REV
+Pinned LONG-VN-FOLD JS implementation (MIT, Long Ngo): https://github.com/xulytiengviet/thuattoanlong/tree/424c9b55dabf0c52bd3eec92490867f864e2a689 . License in reversible/LONGFOLD-LICENSE.txt. New sidecar codec and research demo are separate from ASCII clean and upstream restoration engine.
